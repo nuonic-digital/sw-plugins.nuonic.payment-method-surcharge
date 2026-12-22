@@ -50,7 +50,7 @@ readonly class PaymentMethodChargeCollector implements CartDataCollectorInterfac
             $context->getSalesChannelId()
         ));
 
-        if ('' === $lineItemLabel) {
+        if ($lineItemLabel === '') {
             $lineItemLabel = $this->translator->trans('nuonicPaymentMethodSurcharge.defaultLineItemLabel');
         }
 

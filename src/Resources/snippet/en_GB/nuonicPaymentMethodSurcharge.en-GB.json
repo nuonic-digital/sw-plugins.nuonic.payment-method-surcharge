@@ -1,5 +1,5 @@
 {
-  "nuonicPaymentMethodSurcharge": {
-    "defaultLineItemLabel": "Payment method surcharge"
-  }
+    "nuonicPaymentMethodSurcharge": {
+        "defaultLineItemLabel": "Payment method surcharge"
+    }
 }

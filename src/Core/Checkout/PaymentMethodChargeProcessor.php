@@ -32,7 +32,7 @@ readonly class PaymentMethodChargeProcessor implements CartProcessorInterface
         CartBehavior $behavior,
     ): void {
         $products = $original->getLineItems()->filterType(LineItem::PRODUCT_LINE_ITEM_TYPE);
-        if (0 === count($products)) {
+        if (count($products) === 0) {
             return;
         }
 
@@ -67,7 +67,7 @@ readonly class PaymentMethodChargeProcessor implements CartProcessorInterface
         $lineItem->setPriceDefinition($definition);
 
         $originalLineItem = $original->getLineItems()
-            ->filter(fn (LineItem $lineItem) => self::LINE_ITEM_REFERENCE === $lineItem->getReferencedId())
+            ->filter(fn (LineItem $lineItem) => $lineItem->getReferencedId() === self::LINE_ITEM_REFERENCE)
             ->first();
         if (!is_null($originalLineItem)) {
             $lineItem->setExtensions($originalLineItem->getExtensions());
