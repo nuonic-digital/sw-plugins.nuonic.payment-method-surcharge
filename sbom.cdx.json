@@ -1,0 +1,66 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:510e7a11-f277-40a3-8446-5fe2569d6be3",
+  "version": 1,
+  "dependencies": [
+    {
+      "ref": "app:nuonic/payment-method-surcharge@1.2.0",
+      "dependsOn": [
+        "pkg:composer/shopware/core"
+      ]
+    }
+  ],
+  "metadata": {
+    "timestamp": "2026-12-22T09:17:36Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "group": "shopware",
+          "name": "shopware-cli",
+          "version": "0.23.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "app:nuonic/payment-method-surcharge@1.2.0",
+      "group": "nuonic",
+      "name": "payment-method-surcharge",
+      "version": "1.2.0",
+      "description": "Payment method surcharge",
+      "purl": "pkg:composer/nuonic/payment-method-surcharge@1.2.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    "manufacturer": {
+      "name": "nuonic Digital GmbH & Co. KG",
+      "url": [
+        "https://nuonic.de"
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:composer/shopware/core",
+      "group": "shopware",
+      "name": "core",
+      "purl": "pkg:composer/shopware/core",
+      "versionRange": "vers:composer/>=6.6.7.0|<6.8.0",
+      "isExternal": true,
+      "properties": [
+        {
+          "name": "shopware-cli:composer:constraint",
+          "value": ">=6.6.7.0 <6.8.0"
+        }
+      ]
+    }
+  ]
+}
