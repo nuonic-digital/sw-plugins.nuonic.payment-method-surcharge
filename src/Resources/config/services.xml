@@ -11,7 +11,6 @@
 
         <service id="NuonicPaymentMethodSurcharge\Core\Checkout\PaymentMethodChargeProcessor">
             <argument type="service" id="Shopware\Core\Checkout\Cart\Price\PercentagePriceCalculator"/>
-            <argument type="service" id="Shopware\Core\Checkout\Cart\LineItemFactoryRegistry" />
             <tag name="shopware.cart.processor" priority="100" />
         </service>
 

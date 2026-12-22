@@ -17,7 +17,6 @@
             <label>Payment method charge percentage</label>
             <label lang="de-DE">Aufschlag in Prozent</label>
             <placeholder>0</placeholder>
-            <defaultValue>0</defaultValue>
             <required>true</required>
         </input-field>
 
